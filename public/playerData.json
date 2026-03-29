@@ -1,0 +1,102 @@
+[
+  {
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 92,
+    "batStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Medium",
+    "price": 185000,
+    "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
+  },
+  {
+    "playerName": "Rohit Sharma",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 88,
+    "batStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": 15200,
+    "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "rating": 95,
+    "batStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Fast",
+    "price": 16800,
+    "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All Rounder",
+    "rating": 89,
+    "batStyle": "Left Hand Bat",
+    "bowlingStyle": "Right Arm Fast Medium",
+    "price": 17200,
+    "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 87,
+    "batStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": 12500,
+    "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
+  },
+  {
+    "playerName": "Pat Cummins",
+    "playerCountry": "Australia",
+    "playerType": "Bowler",
+    "rating": 91,
+    "batStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Fast",
+    "price": 15800,
+    "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
+  },
+  {
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 90,
+    "batStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": 14200,
+    "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
+  },
+  {
+    "playerName": "Rashid Khan",
+    "playerCountry": "Afghanistan",
+    "playerType": "Bowler",
+    "rating": 93,
+    "batStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Leg Spin",
+    "price": 13500,
+    "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
+  },
+  {
+    "playerName": "Hardik Pandya",
+    "playerCountry": "India",
+    "playerType": "All Rounder",
+    "rating": 86,
+    "batStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Medium Fast",
+    "price": 14800,
+    "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
+  },
+  {
+    "playerName": "Quinton de Kock",
+    "playerCountry": "South Africa",
+    "playerType": "Wicket Keeper",
+    "rating": 84,
+    "batStyle": "Left Hand Bat",
+    "bowlingStyle": "N/A",
+    "price": 9800,
+    "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
+  }
+]
