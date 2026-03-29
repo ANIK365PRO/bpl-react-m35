@@ -10,6 +10,8 @@ const Players = ({playerPromise, coins, setCoins}) => {
     // console.log(playersData)
     const [selectedTab, SetSelectedTab] = useState("Available")
     const [selectedPlayer, setSelectedPlayer] = useState([])
+    const availableStorage = JSON.parse(localStorage.getItem('players')) || []
+    
 
     const handleTab = (tab) =>{
         SetSelectedTab(tab)
@@ -34,7 +36,7 @@ const Players = ({playerPromise, coins, setCoins}) => {
                     <button 
                     onClick={()=>handleTab('Selected')} 
                     className={`btn rounded-r-2xl rounded-l-none px-6
-                    ${selectedTab === 'Selected' && 'bg-[#E7FE29]'}`}>Selected ({selectedPlayer.length})</button>
+                    ${selectedTab === 'Selected' && 'bg-[#E7FE29]'}`}>Selected ({availableStorage.length})</button>
                 </div>
             </section>
 
@@ -47,7 +49,8 @@ const Players = ({playerPromise, coins, setCoins}) => {
                     selectedPlayer={selectedPlayer} 
                     setSelectedPlayer={setSelectedPlayer}></AvailablePlayers> : 
                     <SelectedPlayers 
-                    selectedPlayer={selectedPlayer}
+                    // selectedPlayer={selectedPlayer}
+                    selectedPlayer={availableStorage}
                     setSelectedPlayer={setSelectedPlayer}
                     coins={coins} 
                     setCoins={setCoins} >    

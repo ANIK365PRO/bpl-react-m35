@@ -7,16 +7,22 @@ const SelectedPlayers = ({selectedPlayer, setSelectedPlayer, coins, setCoins}) =
     // console.log(selectedPlayer)
 
     const handleSelectedPlayer = (player) =>{
-        console.log(player , 'delate player info')
-        console.log(selectedPlayer, 'selectedPlayer')
+        // console.log(player , 'delate player info')
+        // console.log(selectedPlayer, 'selectedPlayer')
         
-        const filteredPlayer = selectedPlayer.filter(
-           ( getPlayer) => getPlayer.playerName != player.playerName);
+        // const filteredPlayer = selectedPlayer.filter(
+        //    ( getPlayer) => getPlayer.playerName != player.playerName);
         
-        console.log(filteredPlayer, 'filterPlayer')
+        // console.log(filteredPlayer, 'filterPlayer')
+
+        const stored = JSON.parse(localStorage.getItem('players')) || [];
+
+        const updated = stored.filter(item => item.id !== player.id);
+
+        localStorage.setItem('players', JSON.stringify(updated));
 
         toast.success(`${player.playerName} is remove to selected list`)
-        setSelectedPlayer(filteredPlayer)
+        setSelectedPlayer(updated)
         setCoins(coins + player.price)
     }
 
@@ -44,4 +50,5 @@ const SelectedPlayers = ({selectedPlayer, setSelectedPlayer, coins, setCoins}) =
     );
 };
 
+// Jakaria Masum
 export default SelectedPlayers;

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { CiFlag1 } from 'react-icons/ci';
 import { toast } from 'react-toastify';
 
@@ -8,7 +8,23 @@ const PlayerCard = ({player, coins, setCoins, selectedPlayer, setSelectedPlayer}
     // console.log(isSelected)
 
     const [isSelected, setIsSelected] = useState(false)
-    const handleIsSelected = () =>{
+   
+    const id=player.id;
+        useEffect(() => {
+            const stored = JSON.parse(localStorage.getItem('players')) || [];
+            console.log(stored)
+
+            const exists = stored.find(item => item.id === player.id);
+
+            if (exists) {
+                
+                // eslint-disable-next-line react-hooks/set-state-in-effect
+                setIsSelected(true)
+            }
+
+        }, [id]);
+        
+    const handleIsSelected = (player) =>{
 
         const newCoins = coins - player.price 
         if(newCoins > 0){
@@ -17,6 +33,11 @@ const PlayerCard = ({player, coins, setCoins, selectedPlayer, setSelectedPlayer}
             toast.warning(`Not enough coins to purchase the ${player.playerName}!!!`)
             return
         }
+
+
+        const availableStorage = JSON.parse(localStorage.getItem('players')) || []
+        const newPlayers = [...availableStorage, player]
+        localStorage.setItem('players', JSON.stringify(newPlayers))
 
         toast.success(`${player.playerName} is selected.`)
         setIsSelected(true)
@@ -63,7 +84,7 @@ const PlayerCard = ({player, coins, setCoins, selectedPlayer, setSelectedPlayer}
                     <section className="flex  justify-between items-center text-lg font-bold">
                         <span>Price: ${player.price}</span>
 
-                        <button className='btn ' onClick={handleIsSelected} disabled={isSelected}>
+                        <button className='btn ' onClick={()=>handleIsSelected(player)} disabled={isSelected}>
                             {
                                 isSelected ? 'Selected' : 'Choose Player'
                             }

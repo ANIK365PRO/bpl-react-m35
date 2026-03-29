@@ -1,5 +1,6 @@
 [
-  {
+  { 
+    "id": 1,
     "playerName": "Virat Kohli",
     "playerCountry": "India",
     "playerType": "Batsman",
@@ -9,7 +10,8 @@
     "price": 185000,
     "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
   },
-  {
+  { 
+    "id": 2,
     "playerName": "Rohit Sharma",
     "playerCountry": "India",
     "playerType": "Batsman",
@@ -20,6 +22,7 @@
     "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
   },
   {
+    "id": 3,
     "playerName": "Jasprit Bumrah",
     "playerCountry": "India",
     "playerType": "Bowler",
@@ -30,6 +33,7 @@
     "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
   },
   {
+    "id": 4,
     "playerName": "Ben Stokes",
     "playerCountry": "England",
     "playerType": "All Rounder",
@@ -40,6 +44,7 @@
     "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
   },
   {
+    "id": 5,
     "playerName": "Kane Williamson",
     "playerCountry": "New Zealand",
     "playerType": "Batsman",
@@ -50,6 +55,7 @@
     "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
   },
   {
+    "id": 6,
     "playerName": "Pat Cummins",
     "playerCountry": "Australia",
     "playerType": "Bowler",
@@ -60,6 +66,7 @@
     "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
   },
   {
+    "id": 7,
     "playerName": "Babar Azam",
     "playerCountry": "Pakistan",
     "playerType": "Batsman",
@@ -70,6 +77,7 @@
     "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
   },
   {
+    "id": 8,
     "playerName": "Rashid Khan",
     "playerCountry": "Afghanistan",
     "playerType": "Bowler",
@@ -80,6 +88,7 @@
     "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
   },
   {
+    "id": 9,
     "playerName": "Hardik Pandya",
     "playerCountry": "India",
     "playerType": "All Rounder",
@@ -90,6 +99,7 @@
     "playerImage": "https://i.ibb.co.com/9kZpyz2Z/virat-Koholi.webp"
   },
   {
+    "id": 10,
     "playerName": "Quinton de Kock",
     "playerCountry": "South Africa",
     "playerType": "Wicket Keeper",
